@@ -1,11 +1,20 @@
-# 0.4.0
+# Changelog
+
+## [2.2.0](https://github.com/unabandoned/color-string/compare/color-string-v2.1.4...color-string-v2.2.0) (2026-12-25)
+
+
+### Features
+
+* adopt color-string as @unabandoned/color-string ([#1](https://github.com/unabandoned/color-string/issues/1)) ([dd8b95d](https://github.com/unabandoned/color-string/commit/dd8b95dbc74c947e5faf9f7e8773210b498adfc3))
+
+## 0.4.0
 
 - Changed: Invalid conversions now return `null` instead of `undefined`
 - Changed: Moved to XO standard
 - Fixed: a few details in package.json
 - Fixed: readme output regarding wrapped hue values ([#21](https://github.com/MoOx/color-string/pull/21))
 
-# 0.3.0
+## 0.3.0
 
 - Fixed: HSL alpha channel ([#16](https://github.com/harthur/color-string/pull/16))
 - Fixed: ability to parse signed number ([#15](https://github.com/harthur/color-string/pull/15))
