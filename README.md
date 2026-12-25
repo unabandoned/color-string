@@ -1,11 +1,13 @@
-# color-string
+# @unabandoned/color-string
+
+A maintained fork of [color-string](https://github.com/Qix-/color-string).
 
 > library for parsing and generating CSS color strings.
 
 ## Install
 
 ```sh
-npm install color-string
+npm install @unabandoned/color-string
 ```
 
 ## Usage
