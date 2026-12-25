@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.2.1](https://github.com/unabandoned/color-string/compare/color-string-v2.2.0...color-string-v2.2.1) (2026-12-25)
+
+
+### Bug Fixes
+
+* parse color strings in linear time ([#4](https://github.com/unabandoned/color-string/issues/4)) ([49941a7](https://github.com/unabandoned/color-string/commit/49941a74177772029822fc595cc98aa1506b1d85))
+
 ## [2.2.0](https://github.com/unabandoned/color-string/compare/color-string-v2.1.4...color-string-v2.2.0) (2026-12-25)
 
 
