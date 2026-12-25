@@ -256,3 +256,28 @@ it("Make sure .get() doesn't return object prototype values (regression test, #4
 it("Make sure writing decimal values as hex doesn't cause bizarre output (regression test, #25)", () => {
 	assert.equal(string.to.hex(44.2, 83.8, 44), '#2C542C');
 });
+
+it('Rejects hostile input in linear time', () => {
+	const pad = ' '.repeat(50_000);
+	const start = performance.now();
+
+	for (const input of [
+		`rgb(1 1 1${pad}x`,
+		`rgb(1${pad}1${pad}1${pad}x`,
+		`rgb(1%${pad}1%${pad}1%${pad}x`,
+		`hsl(1${pad}1%${pad}1%${pad}x`,
+		`hsl(${'1'.repeat(50_000)}x`,
+		`hwb(${pad}x`,
+		`hwb(1${pad}1%${pad}1%${pad}x`,
+	]) {
+		assert.strictEqual(string.get(input), null);
+	}
+
+	// Milliseconds when linear; minutes or more when a pattern backtracks polynomially.
+	assert.ok(performance.now() - start < 2000);
+});
+
+it('Rejects a hue that is missing or runs into the next number', () => {
+	assert.strictEqual(string.get.hsl('hsl(10%10%)'), null);
+	assert.strictEqual(string.get.hwb('hwb( 10% 10%)'), null);
+});
