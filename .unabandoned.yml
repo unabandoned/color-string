@@ -15,12 +15,18 @@ why-forked: >-
   gone more than a year without a release or a commit while carrying a runtime
   dependency of its own. The fork keeps the shipped code as it was in 2.1.4
   and replaces xo and tsd with node:test and a TypeScript check.
+  The fork also loads with require(), so CommonJS packages written for the
+  previous major can use it, and carries the CSS color names itself instead of
+  depending on color-name.
 
 used-by:
   - consumer: "@unabandoned/color"
     purpose: >-
       parses and prints CSS color strings, including inside the
       bootstrap-colorpicker bundle
+  - consumer: "color 3 and 4"
+    purpose: >-
+      parses and prints CSS colors, through an override in our projects
 
 status: active
 

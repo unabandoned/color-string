@@ -12,6 +12,14 @@ npm install @unabandoned/color-string
 
 ## Usage
 
+```js
+import colorString from '@unabandoned/color-string';
+// or, in CommonJS
+const colorString = require('@unabandoned/color-string');
+```
+
+The functions under `colorString.to` take the channels one by one or in an array.
+
 ### Parsing
 
 ```js

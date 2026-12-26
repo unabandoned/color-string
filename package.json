@@ -14,24 +14,37 @@
 		"url": "git+https://github.com/unabandoned/color-string.git"
 	},
 	"type": "module",
-	"exports": "./index.js",
-	"types": "./index.d.ts",
+	"main": "./index.cjs",
+	"exports": {
+		".": {
+			"import": {
+				"types": "./index.d.ts",
+				"default": "./index.js"
+			},
+			"require": {
+				"types": "./index.d.cts",
+				"default": "./index.cjs"
+			}
+		},
+		"./package.json": "./package.json"
+	},
+	"types": "./index.d.cts",
 	"engines": {
 		"node": ">=18"
 	},
 	"scripts": {
-		"test": "node --test test/*.js && tsc --project test/tsconfig.json",
+		"test": "node --test test/*.js test/*.cjs && tsc --project test/tsconfig.json",
 		"prepare": "git config core.hooksPath .githooks || true"
 	},
 	"license": "MIT",
 	"files": [
 		"LICENSE",
 		"index.js",
-		"index.d.ts"
+		"index.cjs",
+		"index.d.ts",
+		"index.d.cts",
+		"color-names.cjs"
 	],
-	"dependencies": {
-		"color-name": "^2.1.1"
-	},
 	"devDependencies": {
 		"@commitlint/cli": "21.3.0",
 		"@commitlint/config-conventional": "21.3.0",
