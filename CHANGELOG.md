@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.3.0](https://github.com/unabandoned/color-string/compare/color-string-v2.2.1...color-string-v2.3.0) (2026-12-26)
+
+
+### Features
+
+* load with require() and accept channel arrays ([#6](https://github.com/unabandoned/color-string/issues/6)) ([c616f91](https://github.com/unabandoned/color-string/commit/c616f9129c10fe5e4fb49532484e274380ae4106))
+
 ## [2.2.1](https://github.com/unabandoned/color-string/compare/color-string-v2.2.0...color-string-v2.2.1) (2026-12-25)
 
 
